@@ -1,0 +1,23 @@
+{
+  "name": "actor-balance",
+  "version": "1.0.0",
+  "description": "액터 모델 기반 은행 계좌 시스템",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "build": "tsc",
+    "dev": "ts-node --watch src/index.ts",
+    "clean": "rm -rf dist"
+  },
+  "keywords": ["actor-model", "xstate", "banking", "typescript"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "xstate": "^4.38.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.8.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.2.2"
+  }
+}
